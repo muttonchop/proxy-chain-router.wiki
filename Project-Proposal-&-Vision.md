@@ -6,7 +6,7 @@ This page outlines the initial proposal for **Proxy Chain Router**, detailing th
 
 ## 1. Introduction
 
-Modern web scraping and data-collection pipelines frequently rely on **multiple proxies**, complex **routing rules**, and the need to **anonymize** traffic. Existing Node libraries like [`[proxy-chain](https://github.com/apify/proxy-chain)`](https://github.com/apify/proxy-chain) and `puppeteer-extra-plugin-proxy-router` solve some of these challenges—but the former provides only minimal building blocks, while the latter is tightly coupled to Puppeteer.
+Modern web scraping and data-collection pipelines frequently rely on **multiple proxies**, complex **routing rules**, and the need to **anonymize** traffic. Existing Node libraries like [proxy-chain](https://github.com/apify/proxy-chain) and puppeteer-extra plugin [plugin-proxy-router](https://github.com/berstend/puppeteer-extra/tree/master/packages/plugin-proxy-router) solve some of these challenges—but the former provides only minimal building blocks, while the latter is tightly coupled to Puppeteer.
 
 **`proxy-chain-router`** would fill this gap by offering a **framework-agnostic, advanced routing layer** on top of `proxy-chain`. On top of that, **packaging `proxy-chain-router` as a Docker image** makes it easy to integrate into microservices, orchestrators (Docker Compose, Kubernetes), and large-scale scraping platforms.
 
