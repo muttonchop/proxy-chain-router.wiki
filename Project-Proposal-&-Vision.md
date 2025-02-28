@@ -196,26 +196,10 @@ Scrapers reference the `proxy-router` container’s address (e.g. `http://proxy-
    - No need to set up or configure multiple ephemeral proxies manually.  
    - Automatic failover and load balancing out of the box.
 
----
-
-## 6. Implementation Roadmap
-
-1. **MVP**  
-   - Basic domain-based routing + concurrency limit.  
-   - Docker image with environment-based config.
-
-2. **Phase 2**  
-   - Per-upstream concurrency, circuit breakers, fallback strategies.  
-   - Detailed logging & metrics + integration with logging frameworks.
-
-3. **Phase 3**  
-   - CLI / UI to manage config on the fly.  
-   - Kubernetes Helm chart or operator for easy scaling.  
-   - Support advanced plugin mechanisms (e.g., geolocation checks, dynamic proxy selection logic).
 
 ---
 
-## 7. Conclusion
+## 6. Conclusion
 
 Building a **`proxy-chain-router`** library (and corresponding Docker image) solves a *real, unfilled need* in the Node.js ecosystem: an advanced, **framework-agnostic** proxy router with ephemeral anonymization, domain-based routing, concurrency/failover, and strong TypeScript support.
 
